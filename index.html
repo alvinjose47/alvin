@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1016" />
+  <title>Alvin Jose | Senior Java Backend Engineer</title>
+  <meta name="description" content="Alvin Jose: Senior Java backend engineer. Spring Boot microservices, Kafka, Redis and enterprise ERP systems." />
+  <meta property="og:title" content="Alvin Jose | Senior Java Backend Engineer" />
+  <meta property="og:description" content="Spring Boot · Kafka · Redis · Microservices" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b1016'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='%232dd4bf' font-family='monospace' font-weight='bold'>AJ</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="blob b3" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo"><span class="c-cyan">&lt;</span>alvin<span class="c-purple">.</span>dev<span class="c-cyan">/&gt;</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about"><span class="num">01.</span>about</a>
+      <a href="#skills"><span class="num">02.</span>skills</a>
+      <a href="#experience"><span class="num">03.</span>experience</a>
+      <a href="#projects"><span class="num">04.</span>projects</a>
+      <a href="#contact" class="btn btn-outline btn-sm">contact()</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="mono c-green hello">$ whoami</p>
+        <h1 class="name">Alvin <span class="grad-text">Jose</span></h1>
+        <h2 class="role mono"><span id="typed"></span><span class="cursor">▍</span></h2>
+        <p class="lead">
+          I build <b>Spring Boot microservices</b> and <b>event-driven systems</b> with Kafka and Redis for enterprise ERP platforms.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View my work →</a>
+          <a href="#contact" class="btn btn-outline">Contact me</a>
+        </div>
+        <div class="hero-meta mono">
+          <span>📍 Kochi, India</span>
+          <span class="live"><span class="dot-live"></span>Open to opportunities</span>
+        </div>
+      </div>
+
+      <div class="code-window tilt" aria-label="Code snippet describing Alvin">
+        <div class="cw-bar">
+          <span class="d red"></span><span class="d yellow"></span><span class="d green"></span>
+          <span class="cw-title mono">AlvinJose.java</span>
+        </div>
+<pre class="cw-body mono"><code><span class="t-ann">@Service</span>
+<span class="t-kw">public class</span> <span class="t-cls">AlvinJose</span> {
+  <span class="t-cls">String</span> role = <span class="t-str">"Senior Software Engineer"</span>;
+  <span class="t-kw">int</span> yearsExp = <span class="t-num">5</span>;
+  <span class="t-cls">List</span>&lt;<span class="t-cls">String</span>&gt; stack = <span class="t-cls">List</span>.of(
+    <span class="t-str">"Java"</span>, <span class="t-str">"Spring Boot"</span>, <span class="t-str">"Kafka"</span>,
+    <span class="t-str">"Redis"</span>, <span class="t-str">"MySQL"</span>);
+
+  <span class="t-ann">@KafkaListener</span>(topics = <span class="t-str">"jobs"</span>)
+  <span class="t-kw">void</span> <span class="t-fn">onOffer</span>(<span class="t-cls">Offer</span> o) {
+    <span class="t-fn">buildScalableSystems</span>(o);
+  }
+}</code></pre>
+      </div>
+
+      <a href="#about" class="scroll-hint mono" aria-label="Scroll down">scroll ↓</a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <h2 class="section-title reveal"><span class="num">01.</span> About</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Senior backend engineer who owns features <b>end to end</b>, from schema design to APIs to real-time pipelines.
+            I currently own the <span class="hl-cyan">Accounts Receivable</span> backend of a multi-tenant ERP platform.
+          </p>
+          <p>
+            I also built my company's <span class="hl-purple">error-tracking platform</span> and mentor junior engineers through code reviews.
+          </p>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><span class="stat-num" data-count="5" data-suffix="+">0</span><span class="stat-label">Years experience</span></div>
+          <div class="stat"><span class="stat-num" data-count="10" data-suffix="+">0</span><span class="stat-label">Services on my error platform</span></div>
+          <div class="stat"><span class="stat-num" data-count="13" data-suffix="+">0</span><span class="stat-label">Certifications</span></div>
+          <div class="stat"><span class="stat-num" data-count="4" data-suffix="+">0</span><span class="stat-label">Production systems built</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <h2 class="section-title reveal"><span class="num">02.</span> Tech stack</h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal" style="--accent: var(--cyan)">
+          <h3>☕ Backend</h3>
+          <div class="chips"><span>Java</span><span>Spring Boot</span><span>REST APIs</span><span>Microservices</span><span>SQL</span></div>
+        </div>
+        <div class="skill-card reveal" style="--accent: var(--purple)">
+          <h3>⚡ Streaming</h3>
+          <div class="chips"><span>Kafka</span><span>Debezium</span><span>SSE</span><span>Event-Driven</span></div>
+        </div>
+        <div class="skill-card reveal" style="--accent: var(--pink)">
+          <h3>🗄️ Data</h3>
+          <div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>RocksDB</span></div>
+        </div>
+        <div class="skill-card reveal" style="--accent: var(--cyan)">
+          <h3>🛠️ Tools</h3>
+          <div class="chips"><span>Git</span><span>Jenkins</span><span>SonarQube</span><span>JIRA</span><span>Postman</span><span>Nexus</span></div>
+        </div>
+        <div class="skill-card reveal" style="--accent: var(--purple)">
+          <h3>🌐 Also</h3>
+          <div class="chips"><span>Python</span><span>C#</span><span>Kotlin</span><span>ASP.NET Core</span><span>Azure</span></div>
+        </div>
+        <div class="skill-card reveal" style="--accent: var(--pink)">
+          <h3>🎓 Education</h3>
+          <p class="skill-note">B.Tech CSE, APJ Abdul Kalam Technological University (2017–21)</p>
+          <p class="skill-note">Mendix Certified · AI training, NIT Calicut</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+      <h2 class="section-title reveal"><span class="num">03.</span> Experience</h2>
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <div class="tl-dot" style="--accent: var(--cyan)"></div>
+          <div class="tl-card">
+            <div class="tl-head">
+              <div>
+                <h3>Senior Software Engineer</h3>
+                <p class="company">Pinnacle Software and Services · Trivandrum</p>
+              </div>
+              <span class="badge mono">Nov 2025 – Now</span>
+            </div>
+            <ul>
+              <li>Built the <b>Accounts Receivable</b> order-to-cash flow end to end: orders, billing, invoicing, payments, credit/debit notes.</li>
+              <li>Built a <b>real-time dashboard</b> with Debezium, Kafka and Redis that replaced repeated COUNT queries, with SSE for live updates.</li>
+              <li>Built a company-wide <b>error-tracking platform</b> that groups exceptions from 10+ microservices into unique issues.</li>
+            </ul>
+            <div class="chips small"><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>MySQL</span><span>MongoDB</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot" style="--accent: var(--purple)"></div>
+          <div class="tl-card">
+            <div class="tl-head">
+              <div>
+                <h3>Senior Software Engineer</h3>
+                <p class="company">G10X Technology · Kochi</p>
+              </div>
+              <span class="badge mono">Dec 2021 – Nov 2025</span>
+            </div>
+            <ul>
+              <li>Built the backend of an <b>AI-assisted incident tool</b>: rule engine, incident lifecycle and AI-suggested fixes.</li>
+              <li>Delivered banking APIs (ASP.NET Core) and an Android app (Kotlin) for clients.</li>
+              <li>Led code reviews, SonarQube quality gates and mentoring.</li>
+            </ul>
+            <div class="chips small"><span>Java</span><span>Spring Boot</span><span>C#</span><span>Kotlin</span><span>Azure DevOps</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <h2 class="section-title reveal"><span class="num">04.</span> Featured work</h2>
+
+      <div class="feature reveal">
+        <div class="feature-info">
+          <p class="mono c-cyan eyebrow">Featured project</p>
+          <h3>Real-time AR Dashboard</h3>
+          <p>Streams database changes through Kafka into Redis, so dashboards get live counts with no expensive queries and no polling.</p>
+          <div class="chips small"><span>Debezium</span><span>Kafka</span><span>Redis</span><span>RocksDB</span><span>SSE</span></div>
+        </div>
+        <div class="pipeline" aria-label="Pipeline: MySQL, Debezium, Kafka, Redis, SSE, Dashboard">
+          <div class="pnode" style="--accent: var(--yellow)">MySQL</div>
+          <div class="pline"><i></i></div>
+          <div class="pnode" style="--accent: var(--pink)">Debezium</div>
+          <div class="pline"><i></i></div>
+          <div class="pnode" style="--accent: var(--purple)">Kafka</div>
+          <div class="pline"><i></i></div>
+          <div class="pnode" style="--accent: var(--red)">Redis</div>
+          <div class="pline"><i></i></div>
+          <div class="pnode" style="--accent: var(--green)">SSE</div>
+          <div class="pline"><i></i></div>
+          <div class="pnode" style="--accent: var(--cyan)">Dashboard</div>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal tilt" style="--accent: var(--purple)">
+          <div class="pc-top"><span class="pc-icon">🐞</span><span class="mono pc-tag">platform</span></div>
+          <h3>Error Tracking Platform</h3>
+          <p>Kafka-based collector that groups exceptions from 10+ services into issues to assign and resolve.</p>
+          <div class="chips small"><span>Kafka</span><span>MongoDB</span><span>Nexus</span></div>
+        </article>
+
+        <article class="project-card reveal tilt" style="--accent: var(--cyan)">
+          <div class="pc-top"><span class="pc-icon">🤖</span><span class="mono pc-tag">AI</span></div>
+          <h3>AI Incident Management</h3>
+          <p>Detects rule violations, opens incidents automatically and suggests fixes with AI.</p>
+          <div class="chips small"><span>Spring Boot</span><span>Rule Engine</span><span>AI</span></div>
+        </article>
+
+        <article class="project-card reveal tilt" style="--accent: var(--pink)">
+          <div class="pc-top"><span class="pc-icon">💰</span><span class="mono pc-tag">ERP</span></div>
+          <h3>AR Order-to-Cash</h3>
+          <p>Full order-to-cash flow with tax, dispute and adjustment logic that keeps balances consistent.</p>
+          <div class="chips small"><span>Spring Boot</span><span>MySQL</span></div>
+        </article>
+
+        <article class="project-card reveal tilt" style="--accent: var(--yellow)">
+          <div class="pc-top"><span class="pc-icon">🏦</span><span class="mono pc-tag">fintech</span></div>
+          <h3>Banking API Integration</h3>
+          <p>REST services over Fiserv banking endpoints, shipped through Azure DevOps.</p>
+          <div class="chips small"><span>ASP.NET Core</span><span>Azure</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <p class="mono c-green reveal">05. Contact</p>
+      <h2 class="contact-title reveal">Let's <span class="grad-text">talk</span>.</h2>
+      <p class="contact-lead reveal">Open to senior backend and Java roles.</p>
+
+      <div class="terminal reveal">
+        <div class="cw-bar"><span class="d red"></span><span class="d yellow"></span><span class="d green"></span><span class="cw-title mono">contact.json</span></div>
+        <div class="term-body mono">
+          <p>{</p>
+          <p class="kv"><span class="t-key">"email"</span>: <a href="mailto:ajalvin007@gmail.com" class="t-str">"ajalvin007@gmail.com"</a>,</p>
+          <p class="kv"><span class="t-key">"phone"</span>: <a href="tel:+919747677576" class="t-str">"+91 97476 77576"</a>,</p>
+          <p class="kv"><span class="t-key">"linkedin"</span>: <a href="https://www.linkedin.com/in/alvinjose47" target="_blank" rel="noopener" class="t-str">"in/alvinjose47"</a></p>
+          <p>}</p>
+        </div>
+      </div>
+
+      <div class="hero-cta center reveal">
+        <a href="mailto:ajalvin007@gmail.com" class="btn btn-primary">✉ Email me</a>
+        <a href="https://www.linkedin.com/in/alvinjose47" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+        <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-outline" id="resumeBtn">⬇ Resume</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <p>© <span id="year"></span> Alvin Jose · Built with HTML, CSS &amp; JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
